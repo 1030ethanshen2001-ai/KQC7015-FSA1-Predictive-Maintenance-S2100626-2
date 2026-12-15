@@ -16,4 +16,4 @@ The CSV contains 5,000 rows and 483 positive labels. The chronological test peri
 
 The notebook generates four PNG charts and five CSV outputs in the working directory. Repeated runs replace those generated files. No previous outputs are required.
 
-OpenAI Codex assisted with code, analysis and documentation.
+Chatgpt assisted with code.
